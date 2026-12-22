@@ -14,7 +14,7 @@ Dominant models of human cognitive optimization rely on complex waking strategie
 
 ### Key Contributions
 
-1. **Reframed the claim.** The title's rhetorical hook ("Sleep Is All You Need") is preserved as a nod to the source of inspiration, while the argument itself is stated as a perspective/narrative review: sleep is a central contributor alongside, not a replacement for, structured waking practice.
+1. **Reframed the claim.** The title ("Sleep Is All You Need") is preserved as a nod to the source of inspiration, while the argument itself is stated as a perspective/narrative review: sleep is a central contributor alongside, not a replacement for, structured waking practice.
 2. **Verified quantitative synthesis.** Rather than citing numbers second-hand, the effect sizes, confidence intervals, heterogeneity statistics, and publication-bias checks were checked against original articles and a published secondary citation:
    - Episodic memory: *g* = 0.44, 95% CI [0.39, 0.50]; reduced to *g* = 0.28 [0.07, 0.48] after correction for selective reporting (Berres & Erdfelder, 2021).
    - Motor consolidation: overall *g* = 0.43 [0.31, 0.55]; finger-tapping *g* = 0.47 (I² = 19.4%), mirror-tracing *g* = 0.62 (I² = 63.5%) — motor consolidation is not a homogeneous category (Schmid et al., 2020).
@@ -43,7 +43,7 @@ The title is a deliberate echo of **Vaswani et al. (2017), "Attention Is All You
 
 ### 主要成果
 
-1. **重新界定主张。** 标题保留了修辞钩子（"Sleep Is All You Need"）以致敬灵感来源，但论证本身定位为观点/叙述性综述：睡眠是核心贡献者，与结构化的清醒练习并行，而非取代它。
+1. **重新界定主张。** 标题（"Sleep Is All You Need"）致敬灵感来源，但论证本身定位为观点/叙述性综述：睡眠是核心贡献者，与结构化的清醒练习并行，而非取代它。
 2. **核实定量证据。** 效应量、置信区间、异质性统计与发表偏倚检验均对照原文核实，而非二手引用：
    - 情景记忆：*g* = 0.44，95% CI [0.39, 0.50]；经选择性报告校正后降为 *g* = 0.28 [0.07, 0.48]（Berres & Erdfelder, 2021）。
    - 运动巩固：总体 *g* = 0.43 [0.31, 0.55]；手指敲击 *g* = 0.47（I² = 19.4%），镜像描画 *g* = 0.62（I² = 63.5%）——"运动巩固"并非同质类别（Schmid et al., 2020）。
